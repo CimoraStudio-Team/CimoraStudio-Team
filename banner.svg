@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" width="1080" height="240">
+<rect width="1080" height="240" fill="#131431"/>
+<text x="54" y="115" font-family="sans-serif" font-weight="bold" font-size="62" fill="white">CimoraStudio</text>
+<text x="58" y="165" font-family="sans-serif" font-size="20" letter-spacing="4" fill="#9bf4ee">PANELS TO MOTION</text>
+<g transform="translate(610 20) skewX(-12)">
+<path fill="#9bf4ee" d="M0 0h135v200H0z"/><path fill="#9981ff" d="M148 0h135v200H148z"/><path fill="#ff8787" d="M296 0h158v200H296z"/>
+<circle cx="370" cy="68" r="49" fill="#fff1bd"/>
+<path fill="#131431" d="M0 180L100 90l80 60 70-40 90 52 114-64v102H0Z"/>
+<path fill="white" d="M65 65l160-41-64 56-17-23z"/><path fill="#534892" d="M144 57l81-33-91 47z"/>
+</g></svg>
