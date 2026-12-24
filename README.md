@@ -1,3 +1,5 @@
+![CimoraStudio comic panels](banner.svg)
+
 # CimoraStudio-Team
 
 Turn a story idea into comic panels and animated scenes.
@@ -13,7 +15,7 @@ CimoraStudio is a creative workspace for writers and artists who plan stories, d
 
 ## What we publish
 
-Free, practical references for comic planning, anime storyboarding, and character consistency. Each external resource is linked to its official source and dated when checked.
+Free, practical references for comic planning, anime storyboarding, and character consistency. See the index for official links and review dates.
 
 ## Disclosure
 
@@ -22,3 +24,7 @@ This account is maintained by CimoraStudio. CimoraStudio is listed in the resour
 ## License
 
 Unless a file states otherwise, original text and templates are CC BY 4.0. External links keep their original licenses and terms.
+
+## 中文入口
+
+[官网](https://www.cimorastudio.com/) · [创作资源](https://github.com/CimoraStudio-Team/awesome-ai-comic-creation) · [分镜模板](https://github.com/CimoraStudio-Team/anime-storyboard-templates) · [角色一致性测试](https://github.com/CimoraStudio-Team/character-consistency-benchmark)
