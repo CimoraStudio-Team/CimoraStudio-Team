@@ -1,5 +1,7 @@
 ![CimoraStudio comic panels](banner.svg)
 
+[Compare five characters across 60 shots](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md) · [Create a comic](https://www.cimorastudio.com/?utm_source=github&utm_medium=referral&utm_campaign=cimorastudio-team) · [中文摘要](https://github.com/CimoraStudio-Team/character-consistency-benchmark/blob/main/REPORT.md#中文摘要)
+
 # CimoraStudio-Team
 
 Turn a story idea into comic panels and animated scenes.
