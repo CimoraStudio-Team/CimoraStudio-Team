@@ -4,6 +4,8 @@
 
 # CimoraStudio-Team
 
+**Free browser tools · 免登录** — [Arrange up to six images and export a PNG](https://cimorastudio-team.github.io/anime-storyboard-templates/) · [Compare two images and export manual scores](https://cimorastudio-team.github.io/anime-storyboard-templates/review.html). Your images stay on your device.
+
 Turn a story idea into comic panels and animated scenes.
 
 CimoraStudio is a creative workspace for writers and artists who plan stories, design characters, arrange visual references, create comic panels, and develop selected moments into animated scenes.
