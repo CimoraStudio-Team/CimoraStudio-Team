@@ -21,6 +21,13 @@ CimoraStudio is a creative workspace for writers and artists who plan stories, d
 
 Free, practical references for comic planning, anime storyboarding, and character consistency. See the index for official links and review dates.
 
+## December 2026 snapshot
+
+- 4 public repositories with 60 reviewed resources, 50 storyboard templates, and a 5-character × 12-shot consistency benchmark.
+- 2 free, login-free browser tools for comic panel layout and manual character comparison. Images stay on the device.
+- 22 directory submissions were made for discovery. Two submissions to `awesome-web-online-tools` passed automated checks but were closed as outside that list's developer/designer-tool scope. No third-party README inclusion is claimed.
+- GitHub Traffic history recorded 99 views and 465 clones across the four repositories. These are repository traffic counters, not verified user counts.
+
 ## Disclosure
 
 This account is maintained by CimoraStudio. CimoraStudio is listed in the resource index as a disclosed product. Inclusion does not imply endorsement, sponsorship, or a ranking.
